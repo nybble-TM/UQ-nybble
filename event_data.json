@@ -302,7 +302,7 @@
       "flag_url": "https://hatscripts.github.io/circle-flags/flags/us.svg"
     }
   ],
-  "totalItemCount": 2,
+  "totalItemCount": 1,
   "sortDirection": "asc",
   "society_club_types": [
     "Faculty - BEL",
@@ -3006,23 +3006,6 @@
   "selectedCountryCode": "AU",
   "success": true,
   "results": [
-    {
-      "sortindex": 1796342400,
-      "image": "https://resources.hellorubric.com/uploaded_assets/817a40d0-e6e8-4cc6-beb8-b56aedb9cd10.png",
-      "societyAvgRating": 0,
-      "destination": "/?eid=95883",
-      "priceTag": "Free",
-      "title": "UQISA Farewell Party",
-      "month": "December",
-      "isUnionItem": false,
-      "subtitle": "Party/BBQ/Social",
-      "societyid": 6249,
-      "eventTime": "10:00 am \u2013 12:00 pm",
-      "societyname": "UQ Indonesian Student Association",
-      "societylogo": "https://resources.hellorubric.com/uploaded_assets/2804080f-f040-461e-8cb8-05e6e4d5dddc.png",
-      "day": "4",
-      "info": "Free"
-    },
     {
       "sortindex": 1796976000,
       "image": "https://portal.getqpay.com/assets/img/patterns/pattern_11.png",
