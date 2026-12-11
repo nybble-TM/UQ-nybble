@@ -1,8 +1,6 @@
 {
   "selectedUniversityId": "12",
-  "society_event_types": [
-    "Party/BBQ/Social"
-  ],
+  "society_event_types": [],
   "showRatingsReviews": false,
   "selectedEventsPeriodFilter": "All",
   "unionEvents": [],
@@ -302,7 +300,7 @@
       "flag_url": "https://hatscripts.github.io/circle-flags/flags/us.svg"
     }
   ],
-  "totalItemCount": 1,
+  "totalItemCount": 0,
   "sortDirection": "asc",
   "society_club_types": [
     "Faculty - BEL",
@@ -3005,24 +3003,6 @@
   "sortType": "date",
   "selectedCountryCode": "AU",
   "success": true,
-  "results": [
-    {
-      "sortindex": 1796976000,
-      "image": "https://portal.getqpay.com/assets/img/patterns/pattern_11.png",
-      "societyAvgRating": 0,
-      "destination": "/?eid=96742",
-      "priceTag": "Paid",
-      "title": "2026 UQCD Awards Night",
-      "month": "December",
-      "isUnionItem": false,
-      "subtitle": "Party/BBQ/Social",
-      "societyid": 2517,
-      "eventTime": "6:00 pm",
-      "societyname": "UQ Cheer and Dance Club",
-      "societylogo": "https://portal.getqpay.com/content/logos/logo_societyid_2517.png",
-      "day": "11",
-      "info": "$32.00"
-    }
-  ],
+  "results": [],
   "selectedState": "Queensland"
 }
