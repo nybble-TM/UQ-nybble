@@ -198,6 +198,12 @@
       "flag_url": "https://hatscripts.github.io/circle-flags/flags/eu.svg"
     },
     {
+      "country_code": "IE",
+      "country": "Ireland",
+      "state": "Munster",
+      "flag_url": "https://hatscripts.github.io/circle-flags/flags/eu.svg"
+    },
+    {
       "country_code": "NZ",
       "country": "New Zealand",
       "state": "Auckland",
@@ -284,6 +290,18 @@
     {
       "country_code": "US",
       "country": "United States",
+      "state": "New York",
+      "flag_url": "https://hatscripts.github.io/circle-flags/flags/us.svg"
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "state": "North Carolina",
+      "flag_url": "https://hatscripts.github.io/circle-flags/flags/us.svg"
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
       "state": "Texas",
       "flag_url": "https://hatscripts.github.io/circle-flags/flags/us.svg"
     },
@@ -345,6 +363,14 @@
     },
     {
       "country": "AU",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_556.png",
+      "name": "Australian Film Television and Radio School",
+      "id": 556,
+      "state": "New South Wales",
+      "shortname": "AFTRS"
+    },
+    {
+      "country": "AU",
       "logo_url": "https://resources.getqpay.com/images/university_logos/5.jpg",
       "name": "University of New South Wales",
       "id": 5,
@@ -358,6 +384,22 @@
       "id": 34,
       "state": "New South Wales",
       "shortname": "CSU"
+    },
+    {
+      "country": "AU",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_562.png",
+      "name": "International College of Management, Sydney",
+      "id": 562,
+      "state": "New South Wales",
+      "shortname": "ICMS"
+    },
+    {
+      "country": "AU",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_560.png",
+      "name": "JMC Academy",
+      "id": 560,
+      "state": "New South Wales",
+      "shortname": "JMC"
     },
     {
       "country": "AU",
@@ -393,11 +435,27 @@
     },
     {
       "country": "AU",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_563.png",
+      "name": "Novus College",
+      "id": 563,
+      "state": "New South Wales",
+      "shortname": "Novus"
+    },
+    {
+      "country": "AU",
       "logo_url": "https://resources.getqpay.com/images/university_logos/9.jpg",
       "name": "NUsport (Newcastle Uni)",
       "id": 536,
       "state": "New South Wales",
       "shortname": "NUsport"
+    },
+    {
+      "country": "AU",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_558.png",
+      "name": "Southern Cross Institute",
+      "id": 558,
+      "state": "New South Wales",
+      "shortname": "SCI"
     },
     {
       "country": "AU",
@@ -553,11 +611,27 @@
     },
     {
       "country": "AU",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_561.png",
+      "name": "Le Cordon Bleu Australia",
+      "id": 561,
+      "state": "South Australia",
+      "shortname": "Le Cordon Bleu"
+    },
+    {
+      "country": "AU",
       "logo_url": "https://resources.getqpay.com/images/university_logos/41.jpg",
       "name": "University of South Australia",
       "id": 41,
       "state": "South Australia",
       "shortname": "UniSA"
+    },
+    {
+      "country": "AU",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_559.png",
+      "name": "Reach Community College",
+      "id": 559,
+      "state": "Tasmania",
+      "shortname": "Reach"
     },
     {
       "country": "AU",
@@ -590,6 +664,14 @@
       "id": 18,
       "state": "Victoria",
       "shortname": "La Trobe"
+    },
+    {
+      "country": "AU",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_548.png",
+      "name": "Melbourne Polytechnic",
+      "id": 548,
+      "state": "Victoria",
+      "shortname": "Melbourne Polytechnic"
     },
     {
       "country": "AU",
@@ -630,6 +712,14 @@
       "id": 15,
       "state": "Victoria",
       "shortname": "UniMelb"
+    },
+    {
+      "country": "AU",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_557.png",
+      "name": "Victorian Institute of Technology",
+      "id": 557,
+      "state": "Victoria",
+      "shortname": "VIT"
     },
     {
       "country": "AU",
@@ -838,6 +928,14 @@
       "id": 214,
       "state": "British Columbia",
       "shortname": "KPU"
+    },
+    {
+      "country": "CA",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_565.png",
+      "name": "Okanagan College",
+      "id": 565,
+      "state": "British Columbia",
+      "shortname": "Okanagan College"
     },
     {
       "country": "CA",
@@ -2313,6 +2411,14 @@
     },
     {
       "country": "GB",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_549.png",
+      "name": "BIMM University",
+      "id": 549,
+      "state": "South East",
+      "shortname": "BIMM"
+    },
+    {
+      "country": "GB",
       "logo_url": "https://resources.hellorubric.com/uploaded_assets/a50e47e9-a159-4f66-8ec1-c0857dfc23f7.png",
       "name": "University of Brighton",
       "id": 74,
@@ -2832,6 +2938,22 @@
       "shortname": "DCU"
     },
     {
+      "country": "IE",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_564.png",
+      "name": "Technological University of the Shannon",
+      "id": 564,
+      "state": "Munster",
+      "shortname": "TUS"
+    },
+    {
+      "country": "IE",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_550.png",
+      "name": "University College Cork",
+      "id": 550,
+      "state": "Munster",
+      "shortname": "UCC"
+    },
+    {
       "country": "NZ",
       "logo_url": "https://resources.getqpay.com/images/university_logos/176.jpg",
       "name": "University of Auckland",
@@ -2905,6 +3027,22 @@
     },
     {
       "country": "US",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_554.png",
+      "name": "California Baptist University",
+      "id": 554,
+      "state": "California",
+      "shortname": "CBU"
+    },
+    {
+      "country": "US",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_553.png",
+      "name": "University of California San Diego",
+      "id": 553,
+      "state": "California",
+      "shortname": "UCSD"
+    },
+    {
+      "country": "US",
       "logo_url": "",
       "name": "University of Hawaii at Manoa",
       "id": 534,
@@ -2918,6 +3056,14 @@
       "id": 531,
       "state": "Illinois",
       "shortname": "DeVry"
+    },
+    {
+      "country": "US",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_552.png",
+      "name": "University of Chicago",
+      "id": 552,
+      "state": "Illinois",
+      "shortname": "UChicago"
     },
     {
       "country": "US",
@@ -2966,6 +3112,22 @@
       "id": 530,
       "state": "New Mexico",
       "shortname": "NMSU"
+    },
+    {
+      "country": "US",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_551.png",
+      "name": "Columbia University",
+      "id": 551,
+      "state": "New York",
+      "shortname": "Columbia"
+    },
+    {
+      "country": "US",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_555.png",
+      "name": "University of North Carolina at Chapel Hill",
+      "id": 555,
+      "state": "North Carolina",
+      "shortname": "UNC"
     },
     {
       "country": "US",
