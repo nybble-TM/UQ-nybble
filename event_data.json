@@ -1,6 +1,8 @@
 {
   "selectedUniversityId": "12",
-  "society_event_types": [],
+  "society_event_types": [
+    "Other"
+  ],
   "showRatingsReviews": false,
   "selectedEventsPeriodFilter": "All",
   "unionEvents": [],
@@ -318,7 +320,7 @@
       "flag_url": "https://hatscripts.github.io/circle-flags/flags/us.svg"
     }
   ],
-  "totalItemCount": 0,
+  "totalItemCount": 1,
   "sortDirection": "asc",
   "society_club_types": [
     "Faculty - BEL",
@@ -3165,6 +3167,24 @@
   "sortType": "date",
   "selectedCountryCode": "AU",
   "success": true,
-  "results": [],
+  "results": [
+    {
+      "sortindex": 1803542400,
+      "image": "https://resources.hellorubric.com/uploaded_assets/16e84db3-a286-43a0-ae92-d9744de52215.png",
+      "societyAvgRating": 0,
+      "destination": "/?eid=97877",
+      "priceTag": "Paid",
+      "title": "Project Hail Mary Movie Night",
+      "month": "February",
+      "isUnionItem": false,
+      "subtitle": "Other",
+      "societyid": 10456,
+      "eventTime": "6:00 pm \u2013 8:00 pm",
+      "societyname": "UQ Medical Humanities Club",
+      "societylogo": "https://resources.hellorubric.com/uploaded_assets/36b91932-8681-4568-89e1-e799b8b99dca.png",
+      "day": "25",
+      "info": "$0.00 - $6.08"
+    }
+  ],
   "selectedState": "Queensland"
 }
