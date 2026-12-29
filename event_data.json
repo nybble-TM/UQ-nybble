@@ -469,6 +469,14 @@
     },
     {
       "country": "AU",
+      "logo_url": "https://resources.hellorubric.com/shared_resources/university_logo_567.png",
+      "name": "TAFE NSW",
+      "id": 567,
+      "state": "New South Wales",
+      "shortname": "TAFE NSW"
+    },
+    {
+      "country": "AU",
       "logo_url": "https://resources.getqpay.com/images/university_logos/505.jpg",
       "name": "Torrens University Australia",
       "id": 505,
